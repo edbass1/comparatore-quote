@@ -1,14 +1,14 @@
 {
- "generato": "2026-12-02T12:50:56Z",
+ "generato": "2026-12-04T08:51:11Z",
  "fonti": {
   "oddschecker": {
    "nome": "Oddschecker Italia",
    "ok": true,
    "vecchi": null,
    "vuoto": null,
-   "n_partite": 173,
+   "n_partite": 167,
    "n_errori": 0,
-   "aggiornato_ok": "2026-12-02T12:52:28Z",
+   "aggiornato_ok": "2026-12-04T08:52:43Z",
    "durata_s": 92,
    "finestra_giorni": 13
   },
@@ -17,10 +17,10 @@
    "ok": true,
    "vecchi": null,
    "vuoto": null,
-   "n_partite": 220,
-   "n_errori": 116,
-   "aggiornato_ok": "2026-12-02T12:59:11Z",
-   "durata_s": 402,
+   "n_partite": 232,
+   "n_errori": 104,
+   "aggiornato_ok": "2026-12-04T09:00:16Z",
+   "durata_s": 451,
    "finestra_giorni": 6
   }
  }
