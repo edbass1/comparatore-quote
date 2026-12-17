@@ -1,15 +1,15 @@
 {
- "generato": "2026-12-17T16:46:28Z",
+ "generato": "2026-12-17T20:54:35Z",
  "fonti": {
   "oddschecker": {
    "nome": "Oddschecker Italia",
    "ok": true,
    "vecchi": null,
    "vuoto": null,
-   "n_partite": 86,
+   "n_partite": 68,
    "n_errori": 1,
-   "aggiornato_ok": "2026-12-17T16:47:57Z",
-   "durata_s": 89,
+   "aggiornato_ok": "2026-12-17T20:55:58Z",
+   "durata_s": 83,
    "finestra_giorni": 13
   },
   "oddspedia": {
@@ -17,10 +17,10 @@
    "ok": true,
    "vecchi": null,
    "vuoto": null,
-   "n_partite": 229,
-   "n_errori": 107,
-   "aggiornato_ok": "2026-12-17T16:53:40Z",
-   "durata_s": 341,
+   "n_partite": 227,
+   "n_errori": 109,
+   "aggiornato_ok": "2026-12-17T21:02:28Z",
+   "durata_s": 389,
    "finestra_giorni": 6
   }
  }
