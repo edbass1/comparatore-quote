@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-26T13:37:13Z",
+ "generato": "2026-12-26T18:36:48Z",
  "fonti": {
   "oddschecker": {
    "nome": "Oddschecker Italia",
@@ -20,7 +20,7 @@
    "n_partite": 0,
    "n_errori": 1,
    "aggiornato_ok": null,
-   "durata_s": 40,
+   "durata_s": 28,
    "finestra_giorni": null
   }
  }
