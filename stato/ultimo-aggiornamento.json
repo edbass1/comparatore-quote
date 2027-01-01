@@ -1,15 +1,15 @@
 {
- "generato": "2027-01-01T09:59:44Z",
+ "generato": "2027-01-01T18:04:50Z",
  "fonti": {
   "oddschecker": {
    "nome": "Oddschecker Italia",
    "ok": true,
    "vecchi": null,
    "vuoto": null,
-   "n_partite": 9,
-   "n_errori": 9,
-   "aggiornato_ok": "2027-01-01T09:59:52Z",
-   "durata_s": 7,
+   "n_partite": 58,
+   "n_errori": 6,
+   "aggiornato_ok": "2027-01-01T18:05:19Z",
+   "durata_s": 30,
    "finestra_giorni": 13
   },
   "oddspedia": {
